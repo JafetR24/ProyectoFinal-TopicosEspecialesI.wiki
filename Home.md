@@ -23,6 +23,7 @@ Así mismo, consideramos el impacto competitivo de una especie sobra la otra:
 Estas variables se disponen de esta manera:
 
 𝑑𝑁1/𝑑𝑡 = 𝑟1𝑁1((𝐾1 − 𝑁1 − 𝛼12𝑁2)/𝐾1)  _ecuación para especie 1_
+
 𝑑𝑁2/𝑑𝑡 = 𝑟2𝑁2((𝐾2 − 𝑁2 − 𝛼21𝑁1)/𝐾2)  _ecuación para especie 2_
 
 Por lógica, sabemos que esta situación puede tener 4 posibles resultados:
